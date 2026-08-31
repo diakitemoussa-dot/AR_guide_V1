@@ -1,20 +1,19 @@
-# guide_AR_V1
+# AR_guide_V1
 
-AR guide project — built with ECS / WebXR.
+AR Guide V1 — World Effects AR project (tap-to-place). Built with ECS / WebXR (8th Wall).
 
 ## Live demo (GitHub Pages)
-After the first push, GitHub Pages will be enabled on the `main` branch (`/` root):
-`https://diakitemoussa-dot.github.io/guide_AR_V1/`
+`https://diakitemoussa-dot.github.io/AR_guide_V1/`
 
 ## Structure
 - `index.html` — entry point
-- `bundle.js` — app bundle
+- `bundle.js` — app bundle (tap-to-place + reset button)
 - `assets/NEW_V01.glb` — 3D model
+- `assets/preview.jpg` — landing page preview
 - `external/runtime/` — runtime + draco / fonts / splat resources
-- `external/xr/` — WebXR (face / slam) + models
 
 ## Run locally
-Just open `index.html` via a local server (required for `fetch` / `wasm`):
+Open via a local server (required for `fetch` / `wasm`):
 
 ```bash
 # python
@@ -26,4 +25,12 @@ npx serve .
 Then open `http://localhost:8000`
 
 ## Deploy
-Repo is hosted at `https://github.com/diakitemoussa-dot/guide_AR_V1`
+Repo: `https://github.com/diakitemoussa-dot/AR_guide_V1`
+GitHub Pages is enabled on `main` branch (`/` root).
+
+## Hosting on GitHub Pages
+This project is hosted on GitHub Pages from `main` (`/`). If you fork it:
+1. Push to `main`
+2. In GitHub → Settings → Pages → Build and deployment → Source: `Deploy from a branch` → Branch: `main` / `/(root)` → Save
+
+XR scripts are loaded from CDN (`cdn.jsdelivr.net`), no local `external/xr` needed.
